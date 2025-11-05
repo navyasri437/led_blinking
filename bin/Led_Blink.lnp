@@ -1,0 +1,4 @@
+"..\bin\STARTUP.obj",
+"..\bin\main.obj" 
+TO "..\bin\Led_Blink" 
+PRINT(".\Listings\Led_Blink.m51") CODE( 0X0000-0X0FFF )
